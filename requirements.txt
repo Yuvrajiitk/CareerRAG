@@ -1,0 +1,11 @@
+langchain
+langchain-community
+langchain-groq
+langchain-huggingface
+chromadb
+rank_bm25
+sentence-transformers
+streamlit
+pypdf
+python-dotenv
+faiss-cpu
